@@ -1,0 +1,7 @@
+{
+  "name": "RoboCrawl",
+  "description": "A professional-grade web interface to control Arduino Nano motors via Web Serial. Features real-time command logging and a Gemini-powered circuit troubleshooting assistant.",
+  "requestFramePermissions": [
+    "serial"
+  ]
+}
